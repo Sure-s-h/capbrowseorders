@@ -16,7 +16,7 @@
 |**Enable TypeScript**<br>False|
 |**Add Eslint configuration**<br>True, see https://www.npmjs.com/package/@sap-ux/eslint-plugin-fiori-tools#rules for the eslint rules.|
 Testing browse order
-testing nagaraju
+testing nagarajuuuu
 ## orderbrowser
 
 Master-detail app for browsing orders.
